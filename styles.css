@@ -10,3 +10,10 @@
 .scan-mode-title{font-size:16px;margin:22px 0 9px!important}.analyze-btn{min-height:57px;font-size:17px}.scan-detail{color:var(--soft);font-size:13px;margin:11px 0 0;text-align:center;line-height:1.5}
 .bottom button{font-size:14px;width:180px}.bottom button svg{width:23px;height:23px}.bottom button.active{background:#e7f2e5}.collection-tools{margin-bottom:14px}.api-help{border:1px solid var(--line);border-radius:13px;padding:13px 15px;margin-top:14px;background:#f7faf6}.api-help summary{cursor:pointer;font-weight:650;font-size:15px;color:var(--green)}.api-help a{color:var(--green);font-weight:650}.api-help .notice{overflow-wrap:anywhere}.api-help .notice .secondary{padding:7px 10px;min-height:40px;font-size:13px}.api-help+button{margin-top:12px}
 @media(max-width:600px){.main{padding-top:18px}.api-quick{gap:9px;padding:12px}.api-quick .tile-icon{width:40px;height:40px;border-radius:12px}.api-quick .tile-icon svg{width:22px;height:22px}.api-quick button{padding:9px 11px;font-size:14px}.scan-panel{padding:14px}.scan-panel .upload{padding:23px 10px}.scan-panel .upload h2{font-size:22px}.scan-panel .button-row .primary,.scan-panel .button-row .secondary{font-size:16px}.bottom button{font-size:12px}.segmented button{font-size:13px}.api-help .notice{flex-wrap:wrap}.api-ready{font-size:13px}}
+/* v1004: plik aktywacji, oddzielony od kopii danych. */
+.activation-quick{flex-wrap:wrap}
+.activation-actions{display:flex;gap:8px;flex-basis:100%}
+.activation-actions button{flex:1}
+.activation-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.activation-buttons button{width:100%;font-size:15px;line-height:1.35}
+@media(max-width:480px){.activation-buttons{grid-template-columns:1fr}.activation-actions button{font-size:13px;padding:10px 6px}}

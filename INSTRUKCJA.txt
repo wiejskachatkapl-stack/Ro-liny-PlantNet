@@ -1,4 +1,4 @@
-ROŚLINJA v1003 — PWA BEZ LOGOWANIA
+ROŚLINJA v1004 — PWA BEZ LOGOWANIA
 
 1. Rozpakuj ZIP. Wszystkie pliki z tego folderu wrzuć do głównego katalogu swojego repozytorium GitHub (lub katalogu, z którego publikujesz Pages).
 2. Włącz GitHub Pages i otwórz opublikowany adres HTTPS.
@@ -12,3 +12,12 @@ Nie wklejaj klucza API do plików repozytorium ani publicznie. Każde urządzeni
 Darmowy limit Pl@ntNet: 500 zapytań dziennie na konto; analiza gatunku i choroby łącznie to 2 zapytania. Choroby obsługiwane są w ograniczonym zakresie, a model nie potwierdza zdrowia rośliny. Pielęgnacja jest dostępna dla gatunków z lokalnej bazy – brak danych jest opisany wprost. Procenty są wskaźnikami pewności modelu, nie gwarancją diagnozy.
 Kolekcja i historia są lokalne. Zrób kopię w Ustawieniach przed wyczyszczeniem danych przeglądarki. Aplikacja nie synchronizuje danych w chmurze.
 Dokumentacja API: https://my.plantnet.org/doc/getting-started/introduction
+
+NOWOŚĆ v1004: PRZENOSZENIE AKTYWACJI
+Na działającym komputerze: Ustawienia → Pobierz plik aktywacji.
+Przenieś pobrany RoslinJa_aktywacja.json prywatnie na drugie urządzenie.
+Na drugim urządzeniu otwórz tę samą aplikację pod tym samym adresem GitHub Pages.
+Kliknij Wczytaj aktywację, wskaż plik JSON i potwierdź.
+Aplikacja sprawdzi połączenie z Pl@ntNet i zapisze klucz w pamięci urządzenia.
+Plik aktywacji zawiera klucz w czytelnej postaci: NIGDY nie dodawaj go do repozytorium i nie udostępniaj nieznajomym. Nie jest częścią paczki instalacyjnej. Po udanym imporcie możesz go usunąć z urządzenia.
+Zwykły eksport historii i roślin pozostaje niezależny i nie zawiera klucza API.
